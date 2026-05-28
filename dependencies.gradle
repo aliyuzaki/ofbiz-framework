@@ -54,8 +54,8 @@ dependencies {
     implementation 'org.apache.pdfbox:pdfbox-io:3.0.7'
     implementation 'org.apache.shiro:shiro-core:1.13.0' // Got "Exception in thread "main" java.lang.UnsupportedOperationException: Cannot create a hash with the given algorithm: argon2" with 2.0.2 in integration tests
     implementation 'org.apache.shiro:shiro-crypto-cipher:2.1.0'
-    implementation 'org.apache.sshd:sshd-core:2.17.1'
-    implementation 'org.apache.sshd:sshd-sftp:2.17.1'
+    implementation 'org.apache.sshd:sshd-core:2.18.0'
+    implementation 'org.apache.sshd:sshd-sftp:2.18.0'
     implementation 'org.apache.tika:tika-core:3.3.0'
     implementation 'org.apache.tika:tika-parsers:3.3.0'
     implementation 'org.apache.tika:tika-parser-pdf-module:3.3.0'
